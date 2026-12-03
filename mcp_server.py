@@ -94,8 +94,3 @@ def analyze_comments(comments: list, task: str) -> str:
         return "Ожидается список комментариев"
     return f"Комментариев: {len(comments)}. Задача: {task}\n\nДанные:\n{comments[:100]}"
     
-app = mcp.streamable_http_app()
-
-if __name__ == "__main__":
-    port = int(os.environ.get("PORT", 8000))
-    mcp.run(transport="streamable-http", host="0.0.0.0", port=port)
