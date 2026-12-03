@@ -92,5 +92,8 @@ def analyze_comments(comments: list, task: str) -> str:
     """Подготовить комментарии для анализа. task — описание задачи на русском."""
     if not isinstance(comments, list):
         return "Ожидается список комментариев"
-    return f"Комментариев: {len(comments)}. Задача: {task}\n\nДанные:\n{comments[:100]}"
+    return f"Комментариев: {len(comments)}. Задача: {task}\n\nДанные:\n{comments[:100]}"def main():
+    """Точка входа для uvx."""
+    mcp.run(transport="stdio")
+    
     
