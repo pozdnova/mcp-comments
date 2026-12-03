@@ -1,0 +1,16 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mcp-video-comments"
+version = "0.1.0"
+description = "MCP server for VK and Rutube comments analysis"
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp>=2.0.0",
+    "requests>=2.31.0",
+]
+
+[project.scripts]
+mcp-comments = "mcp_server:main"
